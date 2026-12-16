@@ -1,6 +1,6 @@
 # hybrid-retrieval-eval
 
-![python](https://img.shields.io/badge/python-3.11%2B-blue) ![licence](https://img.shields.io/badge/licence-MIT-green) ![tests](https://img.shields.io/badge/tests-85%20passing-brightgreen) ![dependencies](https://img.shields.io/badge/dependencies-none-lightgrey) ![no API key](https://img.shields.io/badge/API%20key-not%20needed-lightgrey)
+[![tests](https://github.com/michaelsimunec/hybrid-retrieval-eval/actions/workflows/tests.yml/badge.svg)](https://github.com/michaelsimunec/hybrid-retrieval-eval/actions/workflows/tests.yml) ![python](https://img.shields.io/badge/python-3.11%2B-blue) ![licence](https://img.shields.io/badge/licence-MIT-green) ![dependencies](https://img.shields.io/badge/dependencies-none-lightgrey) ![no API key](https://img.shields.io/badge/API%20key-not%20needed-lightgrey)
 
 A small Python library and command line for drafting replies to customer messages with the help of past replies, and for testing that idea against other methods. From a message log it finds the moments where a customer wrote in and a person on the team typed the answer, stores them in SQLite, and retrieves the few most similar ones for a new message so that a drafting model can use them as examples of content and tone. An evaluation harness then compares ways of finding those examples, and ways of drafting with them, on held-out moments.
 
