@@ -1,0 +1,433 @@
+{"conv": "c0054", "id": "m000001", "direction": "in", "sent_by": "human", "kind": "text", "text": "I would like to send back the woven basket from order #10919.", "ts": "2026-03-02T15:39:26Z"}
+{"conv": "c0054", "id": "m000002", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-03-02T15:39:38Z"}
+{"conv": "c0054", "id": "m000003", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for writing. You can return it within 30 days if it is unused. Send us your order number and we will email a return label. Just reply here if you need anything else.", "ts": "2026-03-02T17:37:16Z"}
+{"conv": "c0067", "id": "m000004", "direction": "in", "sent_by": "human", "kind": "text", "text": "Can you help? The discount code HOME20 is rejected.", "ts": "2026-03-02T18:04:18Z"}
+{"conv": "c0067", "id": "m000005", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi, thanks for your patience. Sorry about that. Codes work once per customer, so HOME20 may have been used before. Tell us your email and we will check. Just reply here if you need anything else.", "ts": "2026-03-02T21:50:50Z"}
+{"conv": "c0067", "id": "m000006", "direction": "in", "sent_by": "human", "kind": "reaction", "text": "liked a message", "ts": "2026-03-02T21:50:53Z"}
+{"conv": "c0067", "id": "m000007", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-03-02T22:44:25Z"}
+{"conv": "c0010", "id": "m000008", "direction": "in", "sent_by": "human", "kind": "text", "text": "Unfortunately the linen apron was damaged in the post.", "ts": "2026-03-05T00:11:50Z"}
+{"conv": "c0010", "id": "m000009", "direction": "in", "sent_by": "human", "kind": "media", "text": "photo of a linen apron with a visible crack and torn packaging", "ts": "2026-03-05T00:12:22Z"}
+{"conv": "c0010", "id": "m000010", "direction": "out", "sent_by": "human", "kind": "text", "text": "Sorry to hear it. Please keep the packaging and we will arrange a replacement for order #10531. We are happy to help.", "ts": "2026-03-05T02:26:33Z"}
+{"conv": "c0010", "id": "m000011", "direction": "in", "sent_by": "human", "kind": "text", "text": "Perfect, I will wait for that.", "ts": "2026-03-05T04:14:39Z"}
+{"conv": "c0063", "id": "m000012", "direction": "in", "sent_by": "human", "kind": "text", "text": "My ceramic mug set arrived broken. What can I do?", "ts": "2026-03-07T05:11:19Z"}
+{"conv": "c0063", "id": "m000013", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-03-07T05:12:23Z"}
+{"conv": "c0063", "id": "m000014", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for writing. I am sorry about that. We will send a replacement, no need to return the broken one.", "ts": "2026-03-07T09:10:45Z"}
+{"conv": "c0063", "id": "m000015", "direction": "out", "sent_by": "human", "kind": "text", "text": "Could you tell us if the outer box was also damaged? It helps us with the carrier. Tell us if that does not work for you.", "ts": "2026-03-07T09:11:28Z"}
+{"conv": "c0063", "id": "m000016", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thank you, that helps.", "ts": "2026-03-07T10:48:42Z"}
+{"conv": "c0027", "id": "m000017", "direction": "in", "sent_by": "human", "kind": "text", "text": "I need to cancel my order from yesterday.", "ts": "2026-03-08T08:27:20Z"}
+{"conv": "c0027", "id": "m000018", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-03-08T08:28:25Z"}
+{"conv": "c0027", "id": "m000019", "direction": "out", "sent_by": "human", "kind": "text", "text": "Yes, order #10772 has not shipped, so we have cancelled it. The refund takes 3 to 5 working days. We are happy to help.", "ts": "2026-03-08T11:21:19Z"}
+{"conv": "c0027", "id": "m000020", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-03-08T13:16:55Z"}
+{"conv": "c0120", "id": "m000021", "direction": "in", "sent_by": "human", "kind": "text", "text": "Please cancel #10047, I found it cheaper elsewhere.", "ts": "2026-03-08T21:40:21Z"}
+{"conv": "c0120", "id": "m000022", "direction": "out", "sent_by": "human", "kind": "text", "text": "Yes, order #10047 has not shipped, so we have cancelled it. The refund takes 3 to 5 working days. Tell us if that does not work for you.", "ts": "2026-03-09T02:04:50Z"}
+{"conv": "c0093", "id": "m000023", "direction": "in", "sent_by": "human", "kind": "text", "text": "Can you help? The discount code HOME20 is rejected.", "ts": "2026-03-13T02:34:27Z"}
+{"conv": "c0093", "id": "m000024", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-03-13T02:35:32Z"}
+{"conv": "c0093", "id": "m000025", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi, thanks for your patience. Thanks for letting us know. That code only applies to orders over 40 euros and cannot be combined with sale items. Just reply here if you need anything else.", "ts": "2026-03-13T04:34:57Z"}
+{"conv": "c0093", "id": "m000026", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-03-13T05:53:40Z"}
+{"conv": "c0087", "id": "m000027", "direction": "in", "sent_by": "human", "kind": "text", "text": "Is the olive wood board dishwasher safe?", "ts": "2026-03-13T20:14:28Z"}
+{"conv": "c0087", "id": "m000028", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-03-13T20:15:17Z"}
+{"conv": "c0087", "id": "m000029", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi there. It is made in our own workshop from natural materials. Each piece varies slightly, which is part of the charm.", "ts": "2026-03-14T01:41:52Z"}
+{"conv": "c0087", "id": "m000030", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thank you, that helps.", "ts": "2026-03-14T03:23:25Z"}
+{"conv": "c0081", "id": "m000031", "direction": "in", "sent_by": "human", "kind": "text", "text": "My beeswax candle arrived broken. What can I do?", "ts": "2026-03-14T08:58:35Z"}
+{"conv": "c0081", "id": "m000032", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi, thanks for your patience. I am sorry about that. We will send a replacement, no need to return the broken one.", "ts": "2026-03-14T11:30:31Z"}
+{"conv": "c0081", "id": "m000033", "direction": "out", "sent_by": "human", "kind": "text", "text": "Could you tell us if the outer box was also damaged? It helps us with the carrier. Tell us if that does not work for you.", "ts": "2026-03-14T11:32:00Z"}
+{"conv": "c0044", "id": "m000034", "direction": "in", "sent_by": "human", "kind": "text", "text": "I tried HOME20 but it says invalid.", "ts": "2026-03-15T02:04:49Z"}
+{"conv": "c0044", "id": "m000035", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-03-15T02:05:12Z"}
+{"conv": "c0044", "id": "m000036", "direction": "out", "sent_by": "template", "kind": "text", "text": "Our team is online Monday to Friday, 9 to 17. We will answer as soon as we are back.", "ts": "2026-03-15T02:05:53Z"}
+{"conv": "c0044", "id": "m000037", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for writing. I see the problem: HOME20 expired last week. I have applied a similar discount to your cart.", "ts": "2026-03-15T03:38:52Z"}
+{"conv": "c0048", "id": "m000038", "direction": "in", "sent_by": "human", "kind": "text", "text": "When will the enamel colander be back in stock?", "ts": "2026-03-16T10:01:23Z"}
+{"conv": "c0048", "id": "m000039", "direction": "out", "sent_by": "human", "kind": "text", "text": "It sells out quickly. The next batch is planned for the end of the month, but dates can shift. Just reply here if you need anything else.", "ts": "2026-03-16T12:39:07Z"}
+{"conv": "c0052", "id": "m000040", "direction": "in", "sent_by": "human", "kind": "text", "text": "The ceramic mug set is sold out. Any idea when it returns?", "ts": "2026-03-16T19:29:38Z"}
+{"conv": "c0052", "id": "m000041", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-03-16T19:29:56Z"}
+{"conv": "c0078", "id": "m000042", "direction": "in", "sent_by": "human", "kind": "text", "text": "Is it too late to change the shipping address on #10908?", "ts": "2026-03-16T21:42:51Z"}
+{"conv": "c0052", "id": "m000043", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for writing. Good news: the ceramic mug set is due back soon. We cannot promise a day yet, sorry.", "ts": "2026-03-17T00:15:38Z"}
+{"conv": "c0078", "id": "m000044", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi there. Not too late. Send us the new address and we will update order #10908 before it is packed. We are happy to help.", "ts": "2026-03-17T00:15:59Z"}
+{"conv": "c0050", "id": "m000045", "direction": "in", "sent_by": "human", "kind": "text", "text": "I need to cancel my order from yesterday.", "ts": "2026-03-17T04:31:57Z"}
+{"conv": "c0014", "id": "m000046", "direction": "in", "sent_by": "human", "kind": "text", "text": "I would like to send back the enamel colander from order #10402.", "ts": "2026-03-17T22:08:26Z"}
+{"conv": "c0014", "id": "m000047", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-03-17T22:09:12Z"}
+{"conv": "c0014", "id": "m000048", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-03-17T22:09:29Z"}
+{"conv": "c0014", "id": "m000049", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi there. Of course. Reply with order #10402 and we will send a prepaid label.", "ts": "2026-03-18T01:11:23Z"}
+{"conv": "c0014", "id": "m000050", "direction": "out", "sent_by": "human", "kind": "text", "text": "Your refund goes back to the original payment method once we receive the parcel. Just reply here if you need anything else.", "ts": "2026-03-18T01:12:39Z"}
+{"conv": "c0045", "id": "m000051", "direction": "in", "sent_by": "human", "kind": "text", "text": "What are the dimensions of the ceramic mug set?", "ts": "2026-03-18T16:28:24Z"}
+{"conv": "c0045", "id": "m000052", "direction": "out", "sent_by": "human", "kind": "text", "text": "The ceramic mug set measures about 7 centimetres across. The exact size is on the product page under details. Have a good week.", "ts": "2026-03-18T22:04:00Z"}
+{"conv": "c0107", "id": "m000053", "direction": "in", "sent_by": "human", "kind": "text", "text": "Is the beeswax candle dishwasher safe?", "ts": "2026-03-18T23:02:23Z"}
+{"conv": "c0107", "id": "m000054", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-03-18T23:03:02Z"}
+{"conv": "c0107", "id": "m000055", "direction": "out", "sent_by": "human", "kind": "text", "text": "Good morning. It is made in our own workshop from natural materials. Each piece varies slightly, which is part of the charm. Have a good week.", "ts": "2026-03-18T23:53:58Z"}
+{"conv": "c0107", "id": "m000056", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-03-19T01:39:45Z"}
+{"conv": "c0079", "id": "m000057", "direction": "in", "sent_by": "human", "kind": "text", "text": "I tried FERN15 but it says invalid.", "ts": "2026-03-20T13:33:22Z"}
+{"conv": "c0079", "id": "m000058", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi there. Sorry about that. Codes work once per customer, so FERN15 may have been used before. Tell us your email and we will check.", "ts": "2026-03-20T14:43:46Z"}
+{"conv": "c0079", "id": "m000059", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-03-20T15:19:32Z"}
+{"conv": "c0069", "id": "m000060", "direction": "in", "sent_by": "human", "kind": "text", "text": "I tried SPRING10 but it says invalid.", "ts": "2026-03-21T20:12:01Z"}
+{"conv": "c0069", "id": "m000061", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-03-21T20:13:03Z"}
+{"conv": "c0069", "id": "m000062", "direction": "out", "sent_by": "human", "kind": "text", "text": "Good morning. Sorry about that. Codes work once per customer, so SPRING10 may have been used before. Tell us your email and we will check. Just reply here if you need anything else.", "ts": "2026-03-22T01:00:09Z"}
+{"conv": "c0074", "id": "m000063", "direction": "in", "sent_by": "human", "kind": "text", "text": "My code SPRING10 does not work at checkout.", "ts": "2026-03-23T10:26:35Z"}
+{"conv": "c0050", "id": "m000064", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi there. Done, #10580 is cancelled. You will get a confirmation email shortly.", "ts": "2026-03-23T12:48:20Z"}
+{"conv": "c0050", "id": "m000065", "direction": "in", "sent_by": "human", "kind": "reaction", "text": "liked a message", "ts": "2026-03-23T12:48:23Z"}
+{"conv": "c0050", "id": "m000066", "direction": "out", "sent_by": "human", "kind": "text", "text": "If you want to reorder later, just let us know. We are happy to help.", "ts": "2026-03-23T12:48:39Z"}
+{"conv": "c0050", "id": "m000067", "direction": "in", "sent_by": "human", "kind": "text", "text": "Ok, understood.", "ts": "2026-03-23T13:53:10Z"}
+{"conv": "c0037", "id": "m000068", "direction": "in", "sent_by": "human", "kind": "text", "text": "When will the linen apron be back in stock?", "ts": "2026-03-24T11:28:32Z"}
+{"conv": "c0037", "id": "m000069", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi there. It sells out quickly. The next batch is planned for the end of the month, but dates can shift.", "ts": "2026-03-24T14:33:37Z"}
+{"conv": "c0040", "id": "m000070", "direction": "in", "sent_by": "human", "kind": "text", "text": "The ceramic mug set is sold out. Any idea when it returns?", "ts": "2026-03-25T12:02:34Z"}
+{"conv": "c0040", "id": "m000071", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-03-25T12:03:17Z"}
+{"conv": "c0071", "id": "m000072", "direction": "in", "sent_by": "human", "kind": "text", "text": "I would like to send back the linen apron from order #10049.", "ts": "2026-03-25T14:08:51Z"}
+{"conv": "c0040", "id": "m000073", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hello, It sells out quickly. The next batch is planned for the end of the month, but dates can shift. Just reply here if you need anything else.", "ts": "2026-03-25T15:13:46Z"}
+{"conv": "c0117", "id": "m000074", "direction": "in", "sent_by": "human", "kind": "text", "text": "Unfortunately the ceramic mug set was damaged in the post.", "ts": "2026-03-26T05:48:13Z"}
+{"conv": "c0117", "id": "m000075", "direction": "in", "sent_by": "human", "kind": "media", "text": "photo of a ceramic mug set with a visible crack and torn packaging", "ts": "2026-03-26T05:48:33Z"}
+{"conv": "c0047", "id": "m000076", "direction": "in", "sent_by": "human", "kind": "text", "text": "I would like to send back the stoneware planter from order #10315.", "ts": "2026-03-26T06:39:35Z"}
+{"conv": "c0047", "id": "m000077", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-03-26T06:40:06Z"}
+{"conv": "c0047", "id": "m000078", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-03-26T06:40:37Z"}
+{"conv": "c0047", "id": "m000079", "direction": "out", "sent_by": "human", "kind": "text", "text": "Of course. Reply with order #10315 and we will send a prepaid label.", "ts": "2026-03-26T07:29:39Z"}
+{"conv": "c0047", "id": "m000080", "direction": "out", "sent_by": "human", "kind": "text", "text": "Your refund goes back to the original payment method once we receive the parcel. Tell us if that does not work for you.", "ts": "2026-03-26T07:30:24Z"}
+{"conv": "c0117", "id": "m000081", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for writing. Sorry to hear it. Please keep the packaging and we will arrange a replacement for order #10883. Have a good week.", "ts": "2026-03-26T07:37:03Z"}
+{"conv": "c0047", "id": "m000082", "direction": "in", "sent_by": "human", "kind": "text", "text": "Ok, understood.", "ts": "2026-03-26T08:17:39Z"}
+{"conv": "c0096", "id": "m000083", "direction": "in", "sent_by": "human", "kind": "text", "text": "Please cancel #10523, I found it cheaper elsewhere.", "ts": "2026-03-26T14:07:07Z"}
+{"conv": "c0096", "id": "m000084", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for writing. Done, #10523 is cancelled. You will get a confirmation email shortly.", "ts": "2026-03-26T18:57:35Z"}
+{"conv": "c0096", "id": "m000085", "direction": "out", "sent_by": "human", "kind": "text", "text": "If you want to reorder later, just let us know. We are happy to help.", "ts": "2026-03-26T18:58:26Z"}
+{"conv": "c0096", "id": "m000086", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-03-26T20:24:18Z"}
+{"conv": "c0111", "id": "m000087", "direction": "in", "sent_by": "human", "kind": "text", "text": "I need to cancel my order from yesterday.", "ts": "2026-03-30T08:01:31Z"}
+{"conv": "c0111", "id": "m000088", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi, thanks for your patience. Done, #10439 is cancelled. You will get a confirmation email shortly.", "ts": "2026-03-30T11:06:41Z"}
+{"conv": "c0111", "id": "m000089", "direction": "out", "sent_by": "human", "kind": "text", "text": "If you want to reorder later, just let us know.", "ts": "2026-03-30T11:07:26Z"}
+{"conv": "c0111", "id": "m000090", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thank you, that helps.", "ts": "2026-03-30T12:26:58Z"}
+{"conv": "c0074", "id": "m000091", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for writing. Thanks for letting us know. That code only applies to orders over 40 euros and cannot be combined with sale items. Have a good week.", "ts": "2026-03-30T13:08:03Z"}
+{"conv": "c0074", "id": "m000092", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-03-30T14:16:03Z"}
+{"conv": "c0058", "id": "m000093", "direction": "in", "sent_by": "human", "kind": "text", "text": "What is your return policy for the stoneware planter?", "ts": "2026-03-31T04:59:03Z"}
+{"conv": "c0058", "id": "m000094", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-03-31T04:59:28Z"}
+{"conv": "c0049", "id": "m000095", "direction": "in", "sent_by": "human", "kind": "text", "text": "I tried HOME20 but it says invalid.", "ts": "2026-03-31T09:57:33Z"}
+{"conv": "c0049", "id": "m000096", "direction": "out", "sent_by": "template", "kind": "text", "text": "Our team is online Monday to Friday, 9 to 17. We will answer as soon as we are back.", "ts": "2026-03-31T09:58:38Z"}
+{"conv": "c0049", "id": "m000097", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for letting us know. That code only applies to orders over 40 euros and cannot be combined with sale items. Tell us if that does not work for you.", "ts": "2026-03-31T13:15:49Z"}
+{"conv": "c0049", "id": "m000098", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-03-31T14:54:24Z"}
+{"conv": "c0071", "id": "m000099", "direction": "out", "sent_by": "human", "kind": "text", "text": "Of course. Reply with order #10049 and we will send a prepaid label.", "ts": "2026-04-01T16:12:26Z"}
+{"conv": "c0071", "id": "m000100", "direction": "out", "sent_by": "human", "kind": "text", "text": "Your refund goes back to the original payment method once we receive the parcel. Just reply here if you need anything else.", "ts": "2026-04-01T16:13:30Z"}
+{"conv": "c0057", "id": "m000101", "direction": "in", "sent_by": "human", "kind": "text", "text": "My code HOME20 does not work at checkout.", "ts": "2026-04-01T21:55:31Z"}
+{"conv": "c0057", "id": "m000102", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hello, I see the problem: HOME20 expired last week. I have applied a similar discount to your cart. Tell us if that does not work for you.", "ts": "2026-04-02T00:41:14Z"}
+{"conv": "c0057", "id": "m000103", "direction": "in", "sent_by": "human", "kind": "reaction", "text": "liked a message", "ts": "2026-04-02T00:41:16Z"}
+{"conv": "c0039", "id": "m000104", "direction": "in", "sent_by": "human", "kind": "text", "text": "What is your return policy for the beeswax candle?", "ts": "2026-04-02T11:08:21Z"}
+{"conv": "c0039", "id": "m000105", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-04-02T11:09:01Z"}
+{"conv": "c0039", "id": "m000106", "direction": "out", "sent_by": "human", "kind": "text", "text": "You can return it within 30 days if it is unused. Send us your order number and we will email a return label.", "ts": "2026-04-02T11:30:18Z"}
+{"conv": "c0039", "id": "m000107", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thank you, that helps.", "ts": "2026-04-02T12:10:00Z"}
+{"conv": "c0029", "id": "m000108", "direction": "in", "sent_by": "human", "kind": "text", "text": "Unfortunately the beeswax candle was damaged in the post.", "ts": "2026-04-03T21:57:15Z"}
+{"conv": "c0029", "id": "m000109", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-04-03T21:58:17Z"}
+{"conv": "c0029", "id": "m000110", "direction": "out", "sent_by": "app", "kind": "text", "text": "Sorry to hear it. Please keep the packaging and we will arrange a replacement for order #10515. Tell us if that does not work for you.", "ts": "2026-04-04T03:41:02Z"}
+{"conv": "c0108", "id": "m000111", "direction": "in", "sent_by": "human", "kind": "text", "text": "I have not had any update on #10126. Can you check?", "ts": "2026-04-04T04:47:12Z"}
+{"conv": "c0029", "id": "m000112", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thank you, that helps.", "ts": "2026-04-04T04:59:36Z"}
+{"conv": "c0108", "id": "m000113", "direction": "out", "sent_by": "app", "kind": "text", "text": "Good morning. Thanks for waiting. Order #10126 left our studio yesterday and the carrier expects it within 4 working days.", "ts": "2026-04-04T07:58:46Z"}
+{"conv": "c0023", "id": "m000114", "direction": "in", "sent_by": "human", "kind": "text", "text": "Can I cancel order #10583? I ordered the wrong thing.", "ts": "2026-04-04T21:00:19Z"}
+{"conv": "c0023", "id": "m000115", "direction": "out", "sent_by": "human", "kind": "text", "text": "Good morning. We can cancel it if it has not gone out. Let me check and come straight back to you. Just reply here if you need anything else.", "ts": "2026-04-04T23:28:33Z"}
+{"conv": "c0031", "id": "m000116", "direction": "in", "sent_by": "human", "kind": "text", "text": "Can you help? The discount code FERN15 is rejected.", "ts": "2026-04-06T05:45:03Z"}
+{"conv": "c0031", "id": "m000117", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-04-06T05:46:06Z"}
+{"conv": "c0031", "id": "m000118", "direction": "out", "sent_by": "human", "kind": "text", "text": "Sorry about that. Codes work once per customer, so FERN15 may have been used before. Tell us your email and we will check. Have a good week.", "ts": "2026-04-06T08:33:27Z"}
+{"conv": "c0031", "id": "m000119", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thank you, that helps.", "ts": "2026-04-06T10:08:45Z"}
+{"conv": "c0101", "id": "m000120", "direction": "in", "sent_by": "human", "kind": "text", "text": "I entered the wrong address on order #10906. Can you change it?", "ts": "2026-04-07T14:42:26Z"}
+{"conv": "c0101", "id": "m000121", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-04-07T14:42:58Z"}
+{"conv": "c0101", "id": "m000122", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-04-07T14:43:31Z"}
+{"conv": "c0101", "id": "m000123", "direction": "out", "sent_by": "human", "kind": "text", "text": "Good morning. Thanks for catching that. Please send the corrected address and we will hold the parcel until it is fixed.", "ts": "2026-04-07T19:57:39Z"}
+{"conv": "c0058", "id": "m000124", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for writing. Returns are free within 30 days. We just need the order number to prepare the label.", "ts": "2026-04-08T04:48:53Z"}
+{"conv": "c0058", "id": "m000125", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-04-08T05:08:20Z"}
+{"conv": "c0095", "id": "m000126", "direction": "in", "sent_by": "human", "kind": "text", "text": "Is it too late to change the shipping address on #10682?", "ts": "2026-04-08T12:57:50Z"}
+{"conv": "c0095", "id": "m000127", "direction": "out", "sent_by": "human", "kind": "text", "text": "Not too late. Send us the new address and we will update order #10682 before it is packed. Just reply here if you need anything else.", "ts": "2026-04-08T15:29:21Z"}
+{"conv": "c0095", "id": "m000128", "direction": "in", "sent_by": "human", "kind": "text", "text": "Ok, understood.", "ts": "2026-04-08T16:53:31Z"}
+{"conv": "c0012", "id": "m000129", "direction": "in", "sent_by": "human", "kind": "text", "text": "Can I cancel order #10640? I ordered the wrong thing.", "ts": "2026-04-09T18:35:50Z"}
+{"conv": "c0012", "id": "m000130", "direction": "out", "sent_by": "app", "kind": "text", "text": "Hi, thanks for your patience. We can cancel it if it has not gone out. Let me check and come straight back to you. We are happy to help.", "ts": "2026-04-09T20:19:27Z"}
+{"conv": "c0012", "id": "m000131", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-04-09T22:00:43Z"}
+{"conv": "c0042", "id": "m000132", "direction": "in", "sent_by": "human", "kind": "text", "text": "The enamel colander from order #10262 came cracked.", "ts": "2026-04-10T20:39:59Z"}
+{"conv": "c0042", "id": "m000133", "direction": "out", "sent_by": "human", "kind": "text", "text": "I am sorry about that. We will send a replacement, no need to return the broken one.", "ts": "2026-04-10T21:16:01Z"}
+{"conv": "c0042", "id": "m000134", "direction": "out", "sent_by": "human", "kind": "text", "text": "Could you tell us if the outer box was also damaged? It helps us with the carrier. Tell us if that does not work for you.", "ts": "2026-04-10T21:16:18Z"}
+{"conv": "c0098", "id": "m000135", "direction": "in", "sent_by": "human", "kind": "text", "text": "How do I return the olive wood board? It is not what I expected.", "ts": "2026-04-11T07:08:34Z"}
+{"conv": "c0098", "id": "m000136", "direction": "out", "sent_by": "human", "kind": "text", "text": "You can return it within 30 days if it is unused. Send us your order number and we will email a return label.", "ts": "2026-04-11T08:59:46Z"}
+{"conv": "c0098", "id": "m000137", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-04-11T09:30:41Z"}
+{"conv": "c0091", "id": "m000138", "direction": "in", "sent_by": "human", "kind": "text", "text": "Can I cancel order #10810? I ordered the wrong thing.", "ts": "2026-04-11T09:32:29Z"}
+{"conv": "c0091", "id": "m000139", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-04-11T09:33:13Z"}
+{"conv": "c0091", "id": "m000140", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-04-11T09:33:33Z"}
+{"conv": "c0034", "id": "m000141", "direction": "in", "sent_by": "human", "kind": "text", "text": "Has order #10666 shipped yet? Nothing has arrived.", "ts": "2026-04-11T11:25:15Z"}
+{"conv": "c0034", "id": "m000142", "direction": "out", "sent_by": "template", "kind": "text", "text": "Our team is online Monday to Friday, 9 to 17. We will answer as soon as we are back.", "ts": "2026-04-11T11:26:19Z"}
+{"conv": "c0091", "id": "m000143", "direction": "out", "sent_by": "app", "kind": "text", "text": "Good morning. Yes, order #10810 has not shipped, so we have cancelled it. The refund takes 3 to 5 working days. Just reply here if you need anything else.", "ts": "2026-04-11T11:58:36Z"}
+{"conv": "c0076", "id": "m000144", "direction": "in", "sent_by": "human", "kind": "text", "text": "Unfortunately the linen apron was damaged in the post.", "ts": "2026-04-11T12:13:51Z"}
+{"conv": "c0076", "id": "m000145", "direction": "in", "sent_by": "human", "kind": "media", "text": "photo of a linen apron with a visible crack and torn packaging", "ts": "2026-04-11T12:13:57Z"}
+{"conv": "c0076", "id": "m000146", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-04-11T12:14:13Z"}
+{"conv": "c0034", "id": "m000147", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi there. Sorry for the wait on #10666. The carrier shows it in transit, so it should reach you in about 2 days.", "ts": "2026-04-11T12:19:56Z"}
+{"conv": "c0076", "id": "m000148", "direction": "out", "sent_by": "app", "kind": "text", "text": "Hi there. I am sorry about that. We will send a replacement, no need to return the broken one.", "ts": "2026-04-11T13:12:33Z"}
+{"conv": "c0076", "id": "m000149", "direction": "out", "sent_by": "human", "kind": "text", "text": "Could you tell us if the outer box was also damaged? It helps us with the carrier.", "ts": "2026-04-11T13:13:12Z"}
+{"conv": "c0034", "id": "m000150", "direction": "in", "sent_by": "human", "kind": "text", "text": "Perfect, I will wait for that.", "ts": "2026-04-11T13:20:26Z"}
+{"conv": "c0043", "id": "m000151", "direction": "in", "sent_by": "human", "kind": "text", "text": "Has order #10160 shipped yet? Nothing has arrived.", "ts": "2026-04-12T07:58:00Z"}
+{"conv": "c0043", "id": "m000152", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-04-12T07:59:02Z"}
+{"conv": "c0043", "id": "m000153", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for writing. I checked order #10160. It is packed and goes out tomorrow morning.", "ts": "2026-04-12T12:08:30Z"}
+{"conv": "c0043", "id": "m000154", "direction": "out", "sent_by": "human", "kind": "text", "text": "You will get a tracking email as soon as the carrier scans it.", "ts": "2026-04-12T12:09:44Z"}
+{"conv": "c0104", "id": "m000155", "direction": "in", "sent_by": "human", "kind": "text", "text": "My ceramic mug set arrived broken. What can I do?", "ts": "2026-04-13T09:39:43Z"}
+{"conv": "c0104", "id": "m000156", "direction": "in", "sent_by": "human", "kind": "media", "text": "photo of a ceramic mug set with a visible crack and torn packaging", "ts": "2026-04-13T09:39:49Z"}
+{"conv": "c0104", "id": "m000157", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hello, Sorry to hear it. Please keep the packaging and we will arrange a replacement for order #10981. Have a good week.", "ts": "2026-04-13T12:51:04Z"}
+{"conv": "c0104", "id": "m000158", "direction": "in", "sent_by": "human", "kind": "text", "text": "Ok, understood.", "ts": "2026-04-13T13:24:20Z"}
+{"conv": "c0068", "id": "m000159", "direction": "in", "sent_by": "human", "kind": "text", "text": "I would like to send back the woven basket from order #10163.", "ts": "2026-04-15T16:13:28Z"}
+{"conv": "c0068", "id": "m000160", "direction": "out", "sent_by": "human", "kind": "text", "text": "Returns are free within 30 days. We just need the order number to prepare the label. We are happy to help.", "ts": "2026-04-15T20:07:49Z"}
+{"conv": "c0019", "id": "m000161", "direction": "in", "sent_by": "human", "kind": "text", "text": "I tried SPRING10 but it says invalid.", "ts": "2026-04-16T10:07:13Z"}
+{"conv": "c0019", "id": "m000162", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for writing. Thanks for letting us know. That code only applies to orders over 40 euros and cannot be combined with sale items.", "ts": "2026-04-16T15:19:28Z"}
+{"conv": "c0019", "id": "m000163", "direction": "in", "sent_by": "human", "kind": "text", "text": "Perfect, I will wait for that.", "ts": "2026-04-16T16:50:57Z"}
+{"conv": "c0011", "id": "m000164", "direction": "in", "sent_by": "human", "kind": "text", "text": "Can you help? The discount code WELCOME5 is rejected.", "ts": "2026-04-17T11:07:33Z"}
+{"conv": "c0011", "id": "m000165", "direction": "out", "sent_by": "human", "kind": "text", "text": "Good morning. Thanks for letting us know. That code only applies to orders over 40 euros and cannot be combined with sale items.", "ts": "2026-04-17T13:16:07Z"}
+{"conv": "c0011", "id": "m000166", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-04-17T13:56:23Z"}
+{"conv": "c0003", "id": "m000167", "direction": "in", "sent_by": "human", "kind": "text", "text": "Hi, where is my order #10071? I placed it 3 days ago.", "ts": "2026-04-17T17:09:32Z"}
+{"conv": "c0003", "id": "m000168", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-04-17T17:10:34Z"}
+{"conv": "c0003", "id": "m000169", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi there. I checked order #10071. It is packed and goes out tomorrow morning.", "ts": "2026-04-17T20:00:48Z"}
+{"conv": "c0003", "id": "m000170", "direction": "out", "sent_by": "human", "kind": "text", "text": "You will get a tracking email as soon as the carrier scans it.", "ts": "2026-04-17T20:01:28Z"}
+{"conv": "c0003", "id": "m000171", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thank you, that helps.", "ts": "2026-04-17T20:55:54Z"}
+{"conv": "c0112", "id": "m000172", "direction": "in", "sent_by": "human", "kind": "text", "text": "The stoneware planter from order #10509 came cracked.", "ts": "2026-04-19T10:36:25Z"}
+{"conv": "c0112", "id": "m000173", "direction": "out", "sent_by": "template", "kind": "text", "text": "Our team is online Monday to Friday, 9 to 17. We will answer as soon as we are back.", "ts": "2026-04-19T10:37:28Z"}
+{"conv": "c0112", "id": "m000174", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hello, I am sorry about that. We will send a replacement, no need to return the broken one.", "ts": "2026-04-19T13:32:04Z"}
+{"conv": "c0112", "id": "m000175", "direction": "out", "sent_by": "human", "kind": "text", "text": "Could you tell us if the outer box was also damaged? It helps us with the carrier. We are happy to help.", "ts": "2026-04-19T13:32:37Z"}
+{"conv": "c0075", "id": "m000176", "direction": "in", "sent_by": "human", "kind": "text", "text": "The linen apron is sold out. Any idea when it returns?", "ts": "2026-04-19T14:31:27Z"}
+{"conv": "c0075", "id": "m000177", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi there. It sells out quickly. The next batch is planned for the end of the month, but dates can shift. Tell us if that does not work for you.", "ts": "2026-04-19T14:37:50Z"}
+{"conv": "c0075", "id": "m000178", "direction": "in", "sent_by": "human", "kind": "text", "text": "Perfect, I will wait for that.", "ts": "2026-04-19T15:58:01Z"}
+{"conv": "c0017", "id": "m000179", "direction": "in", "sent_by": "human", "kind": "text", "text": "How do I return the woven basket? It is not what I expected.", "ts": "2026-04-20T15:55:14Z"}
+{"conv": "c0017", "id": "m000180", "direction": "out", "sent_by": "template", "kind": "text", "text": "Our team is online Monday to Friday, 9 to 17. We will answer as soon as we are back.", "ts": "2026-04-20T15:56:19Z"}
+{"conv": "c0017", "id": "m000181", "direction": "out", "sent_by": "human", "kind": "text", "text": "Returns are free within 30 days. We just need the order number to prepare the label. Have a good week.", "ts": "2026-04-20T19:03:08Z"}
+{"conv": "c0017", "id": "m000182", "direction": "in", "sent_by": "human", "kind": "text", "text": "Ok, understood.", "ts": "2026-04-20T20:54:25Z"}
+{"conv": "c0094", "id": "m000183", "direction": "in", "sent_by": "human", "kind": "text", "text": "I have not had any update on #10631. Can you check?", "ts": "2026-04-21T12:50:01Z"}
+{"conv": "c0094", "id": "m000184", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi, thanks for your patience. Sorry for the wait on #10631. The carrier shows it in transit, so it should reach you in about 6 days.", "ts": "2026-04-21T13:54:46Z"}
+{"conv": "c0094", "id": "m000185", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thank you, that helps.", "ts": "2026-04-21T14:39:57Z"}
+{"conv": "c0106", "id": "m000186", "direction": "in", "sent_by": "human", "kind": "text", "text": "Is it too late to change the shipping address on #10071?", "ts": "2026-04-21T15:01:00Z"}
+{"conv": "c0106", "id": "m000187", "direction": "out", "sent_by": "human", "kind": "text", "text": "Good morning. Thanks for catching that. Please send the corrected address and we will hold the parcel until it is fixed.", "ts": "2026-04-21T17:19:51Z"}
+{"conv": "c0106", "id": "m000188", "direction": "in", "sent_by": "human", "kind": "reaction", "text": "liked a message", "ts": "2026-04-21T17:19:53Z"}
+{"conv": "c0106", "id": "m000189", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-04-21T17:37:01Z"}
+{"conv": "c0085", "id": "m000190", "direction": "in", "sent_by": "human", "kind": "text", "text": "Please cancel #10383, I found it cheaper elsewhere.", "ts": "2026-04-21T19:27:16Z"}
+{"conv": "c0085", "id": "m000191", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-04-21T19:28:01Z"}
+{"conv": "c0085", "id": "m000192", "direction": "out", "sent_by": "template", "kind": "text", "text": "Our team is online Monday to Friday, 9 to 17. We will answer as soon as we are back.", "ts": "2026-04-21T19:28:19Z"}
+{"conv": "c0085", "id": "m000193", "direction": "out", "sent_by": "app", "kind": "text", "text": "Done, #10383 is cancelled. You will get a confirmation email shortly.", "ts": "2026-04-21T22:12:39Z"}
+{"conv": "c0085", "id": "m000194", "direction": "out", "sent_by": "human", "kind": "text", "text": "If you want to reorder later, just let us know. Just reply here if you need anything else.", "ts": "2026-04-21T22:14:08Z"}
+{"conv": "c0022", "id": "m000195", "direction": "in", "sent_by": "human", "kind": "text", "text": "Unfortunately the enamel colander was damaged in the post.", "ts": "2026-04-22T22:38:02Z"}
+{"conv": "c0022", "id": "m000196", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-04-22T22:38:20Z"}
+{"conv": "c0022", "id": "m000197", "direction": "in", "sent_by": "human", "kind": "media", "text": "photo of a enamel colander with a visible crack and torn packaging", "ts": "2026-04-22T22:38:30Z"}
+{"conv": "c0077", "id": "m000198", "direction": "in", "sent_by": "human", "kind": "text", "text": "How do I return the linen apron? It is not what I expected.", "ts": "2026-04-22T22:42:41Z"}
+{"conv": "c0022", "id": "m000199", "direction": "out", "sent_by": "human", "kind": "text", "text": "Sorry to hear it. Please keep the packaging and we will arrange a replacement for order #10334.", "ts": "2026-04-23T00:53:34Z"}
+{"conv": "c0077", "id": "m000200", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hello, Of course. Reply with order #10328 and we will send a prepaid label.", "ts": "2026-04-23T03:36:35Z"}
+{"conv": "c0077", "id": "m000201", "direction": "out", "sent_by": "app", "kind": "text", "text": "Your refund goes back to the original payment method once we receive the parcel.", "ts": "2026-04-23T03:37:45Z"}
+{"conv": "c0016", "id": "m000202", "direction": "in", "sent_by": "human", "kind": "text", "text": "The linen apron is sold out. Any idea when it returns?", "ts": "2026-04-24T01:32:08Z"}
+{"conv": "c0016", "id": "m000203", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hello, Good news: the linen apron is due back soon. We cannot promise a day yet, sorry. Just reply here if you need anything else.", "ts": "2026-04-24T04:42:18Z"}
+{"conv": "c0025", "id": "m000204", "direction": "in", "sent_by": "human", "kind": "text", "text": "I have not had any update on #10117. Can you check?", "ts": "2026-04-24T13:42:07Z"}
+{"conv": "c0025", "id": "m000205", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-04-24T13:42:25Z"}
+{"conv": "c0025", "id": "m000206", "direction": "out", "sent_by": "template", "kind": "text", "text": "Our team is online Monday to Friday, 9 to 17. We will answer as soon as we are back.", "ts": "2026-04-24T13:43:09Z"}
+{"conv": "c0025", "id": "m000207", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi there. Sorry for the wait on #10117. The carrier shows it in transit, so it should reach you in about 7 days. We are happy to help.", "ts": "2026-04-24T19:09:30Z"}
+{"conv": "c0110", "id": "m000208", "direction": "in", "sent_by": "human", "kind": "text", "text": "Hi, where is my order #10225? I placed it 8 days ago.", "ts": "2026-04-27T03:28:06Z"}
+{"conv": "c0110", "id": "m000209", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-04-27T03:29:11Z"}
+{"conv": "c0116", "id": "m000210", "direction": "in", "sent_by": "human", "kind": "text", "text": "Unfortunately the enamel colander was damaged in the post.", "ts": "2026-04-27T08:17:32Z"}
+{"conv": "c0116", "id": "m000211", "direction": "in", "sent_by": "human", "kind": "media", "text": "photo of a enamel colander with a visible crack and torn packaging", "ts": "2026-04-27T08:18:00Z"}
+{"conv": "c0110", "id": "m000212", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi there. Sorry for the wait on #10225. The carrier shows it in transit, so it should reach you in about 8 days. Just reply here if you need anything else.", "ts": "2026-04-27T08:34:40Z"}
+{"conv": "c0116", "id": "m000213", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for writing. That should not happen, sorry. A replacement enamel colander goes out in the next working day. We are happy to help.", "ts": "2026-04-27T13:52:26Z"}
+{"conv": "c0116", "id": "m000214", "direction": "in", "sent_by": "human", "kind": "text", "text": "Ok, understood.", "ts": "2026-04-27T14:33:10Z"}
+{"conv": "c0062", "id": "m000215", "direction": "in", "sent_by": "human", "kind": "text", "text": "What is your return policy for the enamel colander?", "ts": "2026-04-28T18:26:03Z"}
+{"conv": "c0062", "id": "m000216", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-04-28T18:26:41Z"}
+{"conv": "c0062", "id": "m000217", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi, thanks for your patience. You can return it within 30 days if it is unused. Send us your order number and we will email a return label. Just reply here if you need anything else.", "ts": "2026-04-28T22:27:32Z"}
+{"conv": "c0021", "id": "m000218", "direction": "in", "sent_by": "human", "kind": "text", "text": "I entered the wrong address on order #10118. Can you change it?", "ts": "2026-04-29T04:22:19Z"}
+{"conv": "c0021", "id": "m000219", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-04-29T04:22:51Z"}
+{"conv": "c0021", "id": "m000220", "direction": "out", "sent_by": "human", "kind": "text", "text": "Not too late. Send us the new address and we will update order #10118 before it is packed.", "ts": "2026-04-29T05:17:47Z"}
+{"conv": "c0021", "id": "m000221", "direction": "in", "sent_by": "human", "kind": "reaction", "text": "liked a message", "ts": "2026-04-29T05:17:48Z"}
+{"conv": "c0109", "id": "m000222", "direction": "in", "sent_by": "human", "kind": "text", "text": "What is your return policy for the linen apron?", "ts": "2026-04-29T08:53:23Z"}
+{"conv": "c0109", "id": "m000223", "direction": "out", "sent_by": "human", "kind": "text", "text": "Good morning. Of course. Reply with order #10164 and we will send a prepaid label.", "ts": "2026-04-29T11:42:53Z"}
+{"conv": "c0109", "id": "m000224", "direction": "in", "sent_by": "human", "kind": "reaction", "text": "liked a message", "ts": "2026-04-29T11:42:54Z"}
+{"conv": "c0109", "id": "m000225", "direction": "out", "sent_by": "human", "kind": "text", "text": "Your refund goes back to the original payment method once we receive the parcel.", "ts": "2026-04-29T11:43:29Z"}
+{"conv": "c0113", "id": "m000226", "direction": "in", "sent_by": "human", "kind": "text", "text": "The stoneware planter from order #10436 came cracked.", "ts": "2026-04-30T02:50:33Z"}
+{"conv": "c0113", "id": "m000227", "direction": "in", "sent_by": "human", "kind": "media", "text": "photo of a stoneware planter with a visible crack and torn packaging", "ts": "2026-04-30T02:50:49Z"}
+{"conv": "c0113", "id": "m000228", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi, thanks for your patience. That should not happen, sorry. A replacement stoneware planter goes out in the next working day. Just reply here if you need anything else.", "ts": "2026-04-30T06:45:02Z"}
+{"conv": "c0086", "id": "m000229", "direction": "in", "sent_by": "human", "kind": "text", "text": "I would like to send back the olive wood board from order #10480.", "ts": "2026-05-02T00:34:10Z"}
+{"conv": "c0086", "id": "m000230", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi there. Of course. Reply with order #10480 and we will send a prepaid label.", "ts": "2026-05-02T06:26:45Z"}
+{"conv": "c0086", "id": "m000231", "direction": "out", "sent_by": "human", "kind": "text", "text": "Your refund goes back to the original payment method once we receive the parcel.", "ts": "2026-05-02T06:27:05Z"}
+{"conv": "c0086", "id": "m000232", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-05-02T07:48:55Z"}
+{"conv": "c0018", "id": "m000233", "direction": "in", "sent_by": "human", "kind": "text", "text": "When will the enamel colander be back in stock?", "ts": "2026-05-04T07:56:51Z"}
+{"conv": "c0018", "id": "m000234", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-05-04T07:57:26Z"}
+{"conv": "c0100", "id": "m000235", "direction": "in", "sent_by": "human", "kind": "text", "text": "What is your return policy for the linen apron?", "ts": "2026-05-05T11:30:51Z"}
+{"conv": "c0100", "id": "m000236", "direction": "out", "sent_by": "human", "kind": "text", "text": "Good morning. Of course. Reply with order #10841 and we will send a prepaid label.", "ts": "2026-05-05T13:23:34Z"}
+{"conv": "c0100", "id": "m000237", "direction": "out", "sent_by": "human", "kind": "text", "text": "Your refund goes back to the original payment method once we receive the parcel. We are happy to help.", "ts": "2026-05-05T13:24:43Z"}
+{"conv": "c0090", "id": "m000238", "direction": "in", "sent_by": "human", "kind": "text", "text": "I need to cancel my order from yesterday.", "ts": "2026-05-05T17:46:42Z"}
+{"conv": "c0090", "id": "m000239", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for writing. Yes, order #10426 has not shipped, so we have cancelled it. The refund takes 3 to 5 working days. We are happy to help.", "ts": "2026-05-05T21:43:51Z"}
+{"conv": "c0090", "id": "m000240", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-05-05T22:59:49Z"}
+{"conv": "c0105", "id": "m000241", "direction": "in", "sent_by": "human", "kind": "text", "text": "I entered the wrong address on order #10189. Can you change it?", "ts": "2026-05-10T03:21:07Z"}
+{"conv": "c0105", "id": "m000242", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-05-10T03:21:26Z"}
+{"conv": "c0105", "id": "m000243", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for writing. Not too late. Send us the new address and we will update order #10189 before it is packed.", "ts": "2026-05-10T07:44:11Z"}
+{"conv": "c0105", "id": "m000244", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-05-10T08:39:45Z"}
+{"conv": "c0018", "id": "m000245", "direction": "out", "sent_by": "human", "kind": "text", "text": "We expect the next batch of the enamel colander in about 4 weeks. You can sign up for the restock email on its page. Tell us if that does not work for you.", "ts": "2026-05-10T17:16:53Z"}
+{"conv": "c0018", "id": "m000246", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thank you, that helps.", "ts": "2026-05-10T18:21:51Z"}
+{"conv": "c0059", "id": "m000247", "direction": "in", "sent_by": "human", "kind": "text", "text": "I entered the wrong address on order #10969. Can you change it?", "ts": "2026-05-11T13:27:31Z"}
+{"conv": "c0118", "id": "m000248", "direction": "in", "sent_by": "human", "kind": "text", "text": "Please cancel #10443, I found it cheaper elsewhere.", "ts": "2026-05-11T16:26:03Z"}
+{"conv": "c0059", "id": "m000249", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi there. Not too late. Send us the new address and we will update order #10969 before it is packed. Have a good week.", "ts": "2026-05-11T18:47:08Z"}
+{"conv": "c0059", "id": "m000250", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-05-11T19:43:10Z"}
+{"conv": "c0118", "id": "m000251", "direction": "out", "sent_by": "human", "kind": "text", "text": "Yes, order #10443 has not shipped, so we have cancelled it. The refund takes 3 to 5 working days. We are happy to help.", "ts": "2026-05-11T21:03:18Z"}
+{"conv": "c0099", "id": "m000252", "direction": "in", "sent_by": "human", "kind": "text", "text": "Is it too late to change the shipping address on #10705?", "ts": "2026-05-14T07:39:21Z"}
+{"conv": "c0099", "id": "m000253", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-05-14T07:40:23Z"}
+{"conv": "c0056", "id": "m000254", "direction": "in", "sent_by": "human", "kind": "text", "text": "Do you plan to restock the olive wood board?", "ts": "2026-05-14T08:38:01Z"}
+{"conv": "c0056", "id": "m000255", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for writing. We expect the next batch of the olive wood board in about 4 weeks. You can sign up for the restock email on its page. Tell us if that does not work for you.", "ts": "2026-05-14T08:52:05Z"}
+{"conv": "c0056", "id": "m000256", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thank you, that helps.", "ts": "2026-05-14T09:36:18Z"}
+{"conv": "c0099", "id": "m000257", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hello, We can change it as long as the parcel has not left. Reply with the full address and we will confirm. We are happy to help.", "ts": "2026-05-14T13:00:44Z"}
+{"conv": "c0099", "id": "m000258", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-05-14T13:41:16Z"}
+{"conv": "c0089", "id": "m000259", "direction": "in", "sent_by": "human", "kind": "text", "text": "Unfortunately the olive wood board was damaged in the post.", "ts": "2026-05-15T11:52:24Z"}
+{"conv": "c0089", "id": "m000260", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-05-15T11:53:26Z"}
+{"conv": "c0089", "id": "m000261", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hello, I am sorry about that. We will send a replacement, no need to return the broken one.", "ts": "2026-05-15T16:18:20Z"}
+{"conv": "c0089", "id": "m000262", "direction": "out", "sent_by": "human", "kind": "text", "text": "Could you tell us if the outer box was also damaged? It helps us with the carrier. We are happy to help.", "ts": "2026-05-15T16:19:43Z"}
+{"conv": "c0030", "id": "m000263", "direction": "in", "sent_by": "human", "kind": "text", "text": "I tried WELCOME5 but it says invalid.", "ts": "2026-05-17T01:35:01Z"}
+{"conv": "c0030", "id": "m000264", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi, thanks for your patience. Thanks for letting us know. That code only applies to orders over 40 euros and cannot be combined with sale items.", "ts": "2026-05-17T04:35:01Z"}
+{"conv": "c0055", "id": "m000265", "direction": "in", "sent_by": "human", "kind": "text", "text": "What is your return policy for the enamel colander?", "ts": "2026-05-21T13:06:16Z"}
+{"conv": "c0055", "id": "m000266", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi, thanks for your patience. You can return it within 30 days if it is unused. Send us your order number and we will email a return label. We are happy to help.", "ts": "2026-05-21T14:33:44Z"}
+{"conv": "c0004", "id": "m000267", "direction": "in", "sent_by": "human", "kind": "text", "text": "My woven basket arrived broken. What can I do?", "ts": "2026-05-23T04:22:59Z"}
+{"conv": "c0004", "id": "m000268", "direction": "in", "sent_by": "human", "kind": "media", "text": "photo of a woven basket with a visible crack and torn packaging", "ts": "2026-05-23T04:23:11Z"}
+{"conv": "c0004", "id": "m000269", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-05-23T04:24:02Z"}
+{"conv": "c0004", "id": "m000270", "direction": "out", "sent_by": "template", "kind": "text", "text": "Our team is online Monday to Friday, 9 to 17. We will answer as soon as we are back.", "ts": "2026-05-23T04:24:02Z"}
+{"conv": "c0004", "id": "m000271", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hello, Sorry to hear it. Please keep the packaging and we will arrange a replacement for order #10011.", "ts": "2026-05-23T05:42:21Z"}
+{"conv": "c0036", "id": "m000272", "direction": "in", "sent_by": "human", "kind": "text", "text": "Please cancel #10937, I found it cheaper elsewhere.", "ts": "2026-05-23T10:07:00Z"}
+{"conv": "c0036", "id": "m000273", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-05-23T10:07:27Z"}
+{"conv": "c0036", "id": "m000274", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hello, Yes, order #10937 has not shipped, so we have cancelled it. The refund takes 3 to 5 working days. Tell us if that does not work for you.", "ts": "2026-05-23T10:31:12Z"}
+{"conv": "c0036", "id": "m000275", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hello, Yes, order #10937 has not shipped, so we have cancelled it. The refund takes 3 to 5 working days. Tell us if that does not work for you.", "ts": "2026-05-23T10:31:13Z"}
+{"conv": "c0092", "id": "m000276", "direction": "in", "sent_by": "human", "kind": "text", "text": "Has order #10382 shipped yet? Nothing has arrived.", "ts": "2026-05-23T20:13:01Z"}
+{"conv": "c0092", "id": "m000277", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi, thanks for your patience. Sorry for the wait on #10382. The carrier shows it in transit, so it should reach you in about 6 days. We are happy to help.", "ts": "2026-05-23T22:28:05Z"}
+{"conv": "c0092", "id": "m000278", "direction": "in", "sent_by": "human", "kind": "reaction", "text": "liked a message", "ts": "2026-05-23T22:28:08Z"}
+{"conv": "c0092", "id": "m000279", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-05-24T00:12:13Z"}
+{"conv": "c0082", "id": "m000280", "direction": "in", "sent_by": "human", "kind": "text", "text": "Can you tell me what the stoneware planter is made from?", "ts": "2026-05-25T07:35:30Z"}
+{"conv": "c0082", "id": "m000281", "direction": "out", "sent_by": "human", "kind": "text", "text": "Good morning. Yes, the stoneware planter is dishwasher safe, though handwashing keeps the finish looking new for longer. We are happy to help.", "ts": "2026-05-25T08:53:32Z"}
+{"conv": "c0082", "id": "m000282", "direction": "in", "sent_by": "human", "kind": "reaction", "text": "liked a message", "ts": "2026-05-25T08:53:34Z"}
+{"conv": "c0008", "id": "m000283", "direction": "in", "sent_by": "human", "kind": "text", "text": "How do I return the woven basket? It is not what I expected.", "ts": "2026-05-25T10:47:37Z"}
+{"conv": "c0008", "id": "m000284", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-05-25T10:48:13Z"}
+{"conv": "c0008", "id": "m000285", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi there. You can return it within 30 days if it is unused. Send us your order number and we will email a return label. We are happy to help.", "ts": "2026-05-25T12:44:47Z"}
+{"conv": "c0064", "id": "m000286", "direction": "in", "sent_by": "human", "kind": "text", "text": "Hi, where is my order #10501? I placed it 8 days ago.", "ts": "2026-05-25T17:36:32Z"}
+{"conv": "c0064", "id": "m000287", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-05-25T17:36:58Z"}
+{"conv": "c0064", "id": "m000288", "direction": "out", "sent_by": "human", "kind": "text", "text": "Good morning. Thanks for waiting. Order #10501 left our studio yesterday and the carrier expects it within 4 working days. Just reply here if you need anything else.", "ts": "2026-05-25T21:37:41Z"}
+{"conv": "c0064", "id": "m000289", "direction": "in", "sent_by": "human", "kind": "text", "text": "Perfect, I will wait for that.", "ts": "2026-05-25T23:21:30Z"}
+{"conv": "c0035", "id": "m000290", "direction": "in", "sent_by": "human", "kind": "text", "text": "I entered the wrong address on order #10688. Can you change it?", "ts": "2026-05-26T07:26:42Z"}
+{"conv": "c0035", "id": "m000291", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi there. Not too late. Send us the new address and we will update order #10688 before it is packed. We are happy to help.", "ts": "2026-05-26T12:35:15Z"}
+{"conv": "c0114", "id": "m000292", "direction": "in", "sent_by": "human", "kind": "text", "text": "My code FERN15 does not work at checkout.", "ts": "2026-05-27T01:20:10Z"}
+{"conv": "c0114", "id": "m000293", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-05-27T01:21:13Z"}
+{"conv": "c0114", "id": "m000294", "direction": "out", "sent_by": "human", "kind": "text", "text": "Good morning. I see the problem: FERN15 expired last week. I have applied a similar discount to your cart.", "ts": "2026-05-27T06:06:37Z"}
+{"conv": "c0114", "id": "m000295", "direction": "in", "sent_by": "human", "kind": "text", "text": "Perfect, I will wait for that.", "ts": "2026-05-27T06:59:31Z"}
+{"conv": "c0061", "id": "m000296", "direction": "in", "sent_by": "human", "kind": "text", "text": "What are the dimensions of the stoneware planter?", "ts": "2026-05-28T16:51:14Z"}
+{"conv": "c0061", "id": "m000297", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-05-28T16:51:34Z"}
+{"conv": "c0061", "id": "m000298", "direction": "out", "sent_by": "template", "kind": "text", "text": "Our team is online Monday to Friday, 9 to 17. We will answer as soon as we are back.", "ts": "2026-05-28T16:52:19Z"}
+{"conv": "c0061", "id": "m000299", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hello, The stoneware planter measures about 4 centimetres across. The exact size is on the product page under details. Just reply here if you need anything else.", "ts": "2026-05-28T21:54:42Z"}
+{"conv": "c0061", "id": "m000300", "direction": "in", "sent_by": "human", "kind": "reaction", "text": "liked a message", "ts": "2026-05-28T21:54:44Z"}
+{"conv": "c0061", "id": "m000301", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-05-28T22:09:12Z"}
+{"conv": "c0041", "id": "m000302", "direction": "in", "sent_by": "human", "kind": "text", "text": "My enamel colander arrived broken. What can I do?", "ts": "2026-05-30T22:18:46Z"}
+{"conv": "c0041", "id": "m000303", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-05-30T22:19:11Z"}
+{"conv": "c0041", "id": "m000304", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi, thanks for your patience. I am sorry about that. We will send a replacement, no need to return the broken one.", "ts": "2026-05-31T01:43:43Z"}
+{"conv": "c0041", "id": "m000305", "direction": "out", "sent_by": "human", "kind": "text", "text": "Could you tell us if the outer box was also damaged? It helps us with the carrier. Tell us if that does not work for you.", "ts": "2026-05-31T01:44:26Z"}
+{"conv": "c0041", "id": "m000306", "direction": "in", "sent_by": "human", "kind": "text", "text": "Ok, understood.", "ts": "2026-05-31T02:30:50Z"}
+{"conv": "c0007", "id": "m000307", "direction": "in", "sent_by": "human", "kind": "text", "text": "When will the ceramic mug set be back in stock?", "ts": "2026-05-31T05:04:38Z"}
+{"conv": "c0007", "id": "m000308", "direction": "out", "sent_by": "template", "kind": "text", "text": "Our team is online Monday to Friday, 9 to 17. We will answer as soon as we are back.", "ts": "2026-05-31T05:05:39Z"}
+{"conv": "c0007", "id": "m000309", "direction": "out", "sent_by": "human", "kind": "text", "text": "We expect the next batch of the ceramic mug set in about 4 weeks. You can sign up for the restock email on its page. Just reply here if you need anything else.", "ts": "2026-05-31T07:19:49Z"}
+{"conv": "c0060", "id": "m000310", "direction": "in", "sent_by": "human", "kind": "text", "text": "I would like to send back the ceramic mug set from order #10491.", "ts": "2026-06-01T11:38:44Z"}
+{"conv": "c0060", "id": "m000311", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi there. Of course. Reply with order #10491 and we will send a prepaid label.", "ts": "2026-06-01T16:50:36Z"}
+{"conv": "c0060", "id": "m000312", "direction": "out", "sent_by": "human", "kind": "text", "text": "Your refund goes back to the original payment method once we receive the parcel.", "ts": "2026-06-01T16:51:37Z"}
+{"conv": "c0066", "id": "m000313", "direction": "in", "sent_by": "human", "kind": "text", "text": "The stoneware planter is sold out. Any idea when it returns?", "ts": "2026-06-02T21:50:31Z"}
+{"conv": "c0066", "id": "m000314", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-06-02T21:51:03Z"}
+{"conv": "c0066", "id": "m000315", "direction": "out", "sent_by": "template", "kind": "text", "text": "Our team is online Monday to Friday, 9 to 17. We will answer as soon as we are back.", "ts": "2026-06-02T21:51:32Z"}
+{"conv": "c0066", "id": "m000316", "direction": "out", "sent_by": "human", "kind": "text", "text": "It sells out quickly. The next batch is planned for the end of the month, but dates can shift.", "ts": "2026-06-03T00:39:47Z"}
+{"conv": "c0066", "id": "m000317", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-06-03T00:52:06Z"}
+{"conv": "c0033", "id": "m000318", "direction": "in", "sent_by": "human", "kind": "text", "text": "Is it too late to change the shipping address on #10024?", "ts": "2026-06-05T20:51:19Z"}
+{"conv": "c0033", "id": "m000319", "direction": "out", "sent_by": "human", "kind": "text", "text": "Not too late. Send us the new address and we will update order #10024 before it is packed. Have a good week.", "ts": "2026-06-06T01:53:44Z"}
+{"conv": "c0033", "id": "m000320", "direction": "in", "sent_by": "human", "kind": "reaction", "text": "liked a message", "ts": "2026-06-06T01:53:47Z"}
+{"conv": "c0072", "id": "m000321", "direction": "in", "sent_by": "human", "kind": "text", "text": "How do I return the ceramic mug set? It is not what I expected.", "ts": "2026-06-06T08:29:00Z"}
+{"conv": "c0070", "id": "m000322", "direction": "in", "sent_by": "human", "kind": "text", "text": "How do I return the olive wood board? It is not what I expected.", "ts": "2026-06-06T11:34:00Z"}
+{"conv": "c0070", "id": "m000323", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-06-06T11:34:35Z"}
+{"conv": "c0072", "id": "m000324", "direction": "out", "sent_by": "human", "kind": "text", "text": "Of course. Reply with order #10590 and we will send a prepaid label.", "ts": "2026-06-06T13:53:01Z"}
+{"conv": "c0072", "id": "m000325", "direction": "out", "sent_by": "human", "kind": "text", "text": "Your refund goes back to the original payment method once we receive the parcel.", "ts": "2026-06-06T13:53:26Z"}
+{"conv": "c0072", "id": "m000326", "direction": "in", "sent_by": "human", "kind": "text", "text": "Ok, understood.", "ts": "2026-06-06T14:28:02Z"}
+{"conv": "c0070", "id": "m000327", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi, thanks for your patience. Returns are free within 30 days. We just need the order number to prepare the label.", "ts": "2026-06-06T17:25:38Z"}
+{"conv": "c0001", "id": "m000328", "direction": "in", "sent_by": "human", "kind": "text", "text": "Do you plan to restock the ceramic mug set?", "ts": "2026-06-06T19:13:58Z"}
+{"conv": "c0001", "id": "m000329", "direction": "out", "sent_by": "template", "kind": "text", "text": "Our team is online Monday to Friday, 9 to 17. We will answer as soon as we are back.", "ts": "2026-06-06T19:15:01Z"}
+{"conv": "c0001", "id": "m000330", "direction": "out", "sent_by": "human", "kind": "text", "text": "Good morning. Good news: the ceramic mug set is due back soon. We cannot promise a day yet, sorry.", "ts": "2026-06-06T19:49:36Z"}
+{"conv": "c0005", "id": "m000331", "direction": "in", "sent_by": "human", "kind": "text", "text": "I would like to send back the stoneware planter from order #10218.", "ts": "2026-06-09T23:14:01Z"}
+{"conv": "c0005", "id": "m000332", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-06-09T23:14:15Z"}
+{"conv": "c0005", "id": "m000333", "direction": "out", "sent_by": "human", "kind": "text", "text": "Of course. Reply with order #10218 and we will send a prepaid label.", "ts": "2026-06-10T02:52:17Z"}
+{"conv": "c0005", "id": "m000334", "direction": "out", "sent_by": "human", "kind": "text", "text": "Your refund goes back to the original payment method once we receive the parcel. We are happy to help.", "ts": "2026-06-10T02:52:46Z"}
+{"conv": "c0026", "id": "m000335", "direction": "in", "sent_by": "human", "kind": "text", "text": "I have not had any update on #10395. Can you check?", "ts": "2026-06-13T00:20:11Z"}
+{"conv": "c0026", "id": "m000336", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-06-13T00:21:16Z"}
+{"conv": "c0026", "id": "m000337", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for writing. I checked order #10395. It is packed and goes out tomorrow morning.", "ts": "2026-06-13T03:31:46Z"}
+{"conv": "c0026", "id": "m000338", "direction": "out", "sent_by": "human", "kind": "text", "text": "You will get a tracking email as soon as the carrier scans it. Just reply here if you need anything else.", "ts": "2026-06-13T03:32:51Z"}
+{"conv": "c0026", "id": "m000339", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thank you, that helps.", "ts": "2026-06-13T05:06:44Z"}
+{"conv": "c0028", "id": "m000340", "direction": "in", "sent_by": "human", "kind": "text", "text": "The linen apron from order #10051 came cracked.", "ts": "2026-06-13T16:03:07Z"}
+{"conv": "c0028", "id": "m000341", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-06-13T16:03:35Z"}
+{"conv": "c0028", "id": "m000342", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hello, That should not happen, sorry. A replacement linen apron goes out in the next working day. Tell us if that does not work for you.", "ts": "2026-06-13T17:39:57Z"}
+{"conv": "c0038", "id": "m000343", "direction": "in", "sent_by": "human", "kind": "text", "text": "I tried HOME20 but it says invalid.", "ts": "2026-06-13T20:13:22Z"}
+{"conv": "c0038", "id": "m000344", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-06-13T20:14:10Z"}
+{"conv": "c0038", "id": "m000345", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi, thanks for your patience. I see the problem: HOME20 expired last week. I have applied a similar discount to your cart.", "ts": "2026-06-13T23:25:15Z"}
+{"conv": "c0038", "id": "m000346", "direction": "in", "sent_by": "human", "kind": "reaction", "text": "liked a message", "ts": "2026-06-13T23:25:17Z"}
+{"conv": "c0038", "id": "m000347", "direction": "in", "sent_by": "human", "kind": "text", "text": "Ok, understood.", "ts": "2026-06-14T01:02:53Z"}
+{"conv": "c0115", "id": "m000348", "direction": "in", "sent_by": "human", "kind": "text", "text": "I tried HOME20 but it says invalid.", "ts": "2026-06-14T11:03:27Z"}
+{"conv": "c0115", "id": "m000349", "direction": "out", "sent_by": "human", "kind": "text", "text": "I see the problem: HOME20 expired last week. I have applied a similar discount to your cart. Have a good week.", "ts": "2026-06-14T16:44:12Z"}
+{"conv": "c0080", "id": "m000350", "direction": "in", "sent_by": "human", "kind": "text", "text": "Unfortunately the linen apron was damaged in the post.", "ts": "2026-06-14T17:52:50Z"}
+{"conv": "c0080", "id": "m000351", "direction": "in", "sent_by": "human", "kind": "media", "text": "photo of a linen apron with a visible crack and torn packaging", "ts": "2026-06-14T17:53:13Z"}
+{"conv": "c0080", "id": "m000352", "direction": "out", "sent_by": "template", "kind": "text", "text": "Our team is online Monday to Friday, 9 to 17. We will answer as soon as we are back.", "ts": "2026-06-14T17:53:53Z"}
+{"conv": "c0115", "id": "m000353", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-06-14T18:41:55Z"}
+{"conv": "c0083", "id": "m000354", "direction": "in", "sent_by": "human", "kind": "text", "text": "What are the dimensions of the ceramic mug set?", "ts": "2026-06-14T18:53:30Z"}
+{"conv": "c0083", "id": "m000355", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-06-14T18:53:43Z"}
+{"conv": "c0009", "id": "m000356", "direction": "in", "sent_by": "human", "kind": "text", "text": "Please update the delivery address for #10360, I moved last week.", "ts": "2026-06-14T20:46:18Z"}
+{"conv": "c0009", "id": "m000357", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-06-14T20:47:21Z"}
+{"conv": "c0009", "id": "m000358", "direction": "out", "sent_by": "template", "kind": "text", "text": "Our team is online Monday to Friday, 9 to 17. We will answer as soon as we are back.", "ts": "2026-06-14T20:47:22Z"}
+{"conv": "c0080", "id": "m000359", "direction": "out", "sent_by": "human", "kind": "text", "text": "I am sorry about that. We will send a replacement, no need to return the broken one.", "ts": "2026-06-14T20:51:05Z"}
+{"conv": "c0080", "id": "m000360", "direction": "out", "sent_by": "human", "kind": "text", "text": "Could you tell us if the outer box was also damaged? It helps us with the carrier.", "ts": "2026-06-14T20:51:38Z"}
+{"conv": "c0083", "id": "m000361", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for writing. Yes, the ceramic mug set is dishwasher safe, though handwashing keeps the finish looking new for longer.", "ts": "2026-06-14T22:35:51Z"}
+{"conv": "c0083", "id": "m000362", "direction": "in", "sent_by": "human", "kind": "text", "text": "Perfect, I will wait for that.", "ts": "2026-06-14T23:49:35Z"}
+{"conv": "c0002", "id": "m000363", "direction": "in", "sent_by": "human", "kind": "text", "text": "I have not had any update on #10851. Can you check?", "ts": "2026-06-15T21:08:50Z"}
+{"conv": "c0002", "id": "m000364", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-06-15T21:09:18Z"}
+{"conv": "c0002", "id": "m000365", "direction": "out", "sent_by": "human", "kind": "text", "text": "I checked order #10851. It is packed and goes out tomorrow morning.", "ts": "2026-06-16T00:17:40Z"}
+{"conv": "c0002", "id": "m000366", "direction": "out", "sent_by": "human", "kind": "text", "text": "You will get a tracking email as soon as the carrier scans it. Tell us if that does not work for you.", "ts": "2026-06-16T00:18:37Z"}
+{"conv": "c0002", "id": "m000367", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-06-16T00:55:37Z"}
+{"conv": "c0032", "id": "m000368", "direction": "in", "sent_by": "human", "kind": "text", "text": "My beeswax candle arrived broken. What can I do?", "ts": "2026-06-16T03:19:37Z"}
+{"conv": "c0032", "id": "m000369", "direction": "in", "sent_by": "human", "kind": "media", "text": "photo of a beeswax candle with a visible crack and torn packaging", "ts": "2026-06-16T03:20:08Z"}
+{"conv": "c0032", "id": "m000370", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-06-16T03:20:41Z"}
+{"conv": "c0006", "id": "m000371", "direction": "in", "sent_by": "human", "kind": "text", "text": "Can you tell me what the ceramic mug set is made from?", "ts": "2026-06-16T04:42:23Z"}
+{"conv": "c0006", "id": "m000372", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-06-16T04:42:35Z"}
+{"conv": "c0006", "id": "m000373", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-06-16T04:43:26Z"}
+{"conv": "c0032", "id": "m000374", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi there. That should not happen, sorry. A replacement beeswax candle goes out in the next working day. We are happy to help.", "ts": "2026-06-16T08:51:28Z"}
+{"conv": "c0006", "id": "m000375", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi, thanks for your patience. The ceramic mug set measures about 3 centimetres across. The exact size is on the product page under details. We are happy to help.", "ts": "2026-06-16T09:10:15Z"}
+{"conv": "c0032", "id": "m000376", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-06-16T10:44:17Z"}
+{"conv": "c0020", "id": "m000377", "direction": "in", "sent_by": "human", "kind": "text", "text": "I entered the wrong address on order #10617. Can you change it?", "ts": "2026-06-16T20:07:12Z"}
+{"conv": "c0020", "id": "m000378", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-06-16T20:08:14Z"}
+{"conv": "c0020", "id": "m000379", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi, thanks for your patience. Thanks for catching that. Please send the corrected address and we will hold the parcel until it is fixed. Tell us if that does not work for you.", "ts": "2026-06-16T22:45:52Z"}
+{"conv": "c0020", "id": "m000380", "direction": "in", "sent_by": "human", "kind": "text", "text": "Perfect, I will wait for that.", "ts": "2026-06-16T23:17:58Z"}
+{"conv": "c0073", "id": "m000381", "direction": "in", "sent_by": "human", "kind": "text", "text": "I tried SPRING10 but it says invalid.", "ts": "2026-06-17T10:49:18Z"}
+{"conv": "c0073", "id": "m000382", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-06-17T10:50:21Z"}
+{"conv": "c0073", "id": "m000383", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi there. I see the problem: SPRING10 expired last week. I have applied a similar discount to your cart.", "ts": "2026-06-17T15:34:47Z"}
+{"conv": "c0073", "id": "m000384", "direction": "in", "sent_by": "human", "kind": "text", "text": "Perfect, I will wait for that.", "ts": "2026-06-17T16:45:21Z"}
+{"conv": "c0051", "id": "m000385", "direction": "in", "sent_by": "human", "kind": "text", "text": "Is the beeswax candle dishwasher safe?", "ts": "2026-06-18T06:04:09Z"}
+{"conv": "c0051", "id": "m000386", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-06-18T06:04:54Z"}
+{"conv": "c0051", "id": "m000387", "direction": "out", "sent_by": "human", "kind": "text", "text": "Good morning. Yes, the beeswax candle is dishwasher safe, though handwashing keeps the finish looking new for longer.", "ts": "2026-06-18T09:53:33Z"}
+{"conv": "c0051", "id": "m000388", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-06-18T10:49:47Z"}
+{"conv": "c0015", "id": "m000389", "direction": "in", "sent_by": "human", "kind": "text", "text": "Can I cancel order #10089? I ordered the wrong thing.", "ts": "2026-06-19T12:46:13Z"}
+{"conv": "c0015", "id": "m000390", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-06-19T12:47:16Z"}
+{"conv": "c0015", "id": "m000391", "direction": "out", "sent_by": "human", "kind": "text", "text": "Yes, order #10089 has not shipped, so we have cancelled it. The refund takes 3 to 5 working days.", "ts": "2026-06-19T17:24:15Z"}
+{"conv": "c0065", "id": "m000392", "direction": "in", "sent_by": "human", "kind": "text", "text": "Has order #10924 shipped yet? Nothing has arrived.", "ts": "2026-06-19T19:46:12Z"}
+{"conv": "c0065", "id": "m000393", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-06-19T19:46:42Z"}
+{"conv": "c0065", "id": "m000394", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for waiting. Order #10924 left our studio yesterday and the carrier expects it within 2 working days. Just reply here if you need anything else.", "ts": "2026-06-19T21:45:45Z"}
+{"conv": "c0053", "id": "m000395", "direction": "in", "sent_by": "human", "kind": "text", "text": "My code HOME20 does not work at checkout.", "ts": "2026-06-20T09:25:52Z"}
+{"conv": "c0053", "id": "m000396", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-06-20T09:26:56Z"}
+{"conv": "c0053", "id": "m000397", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for letting us know. That code only applies to orders over 40 euros and cannot be combined with sale items. Just reply here if you need anything else.", "ts": "2026-06-20T10:58:42Z"}
+{"conv": "c0053", "id": "m000398", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for letting us know. That code only applies to orders over 40 euros and cannot be combined with sale items. Just reply here if you need anything else.", "ts": "2026-06-20T10:58:43Z"}
+{"conv": "c0097", "id": "m000399", "direction": "in", "sent_by": "human", "kind": "text", "text": "Please update the delivery address for #10747, I moved last week.", "ts": "2026-06-20T22:30:32Z"}
+{"conv": "c0009", "id": "m000400", "direction": "out", "sent_by": "human", "kind": "text", "text": "Good morning. Not too late. Send us the new address and we will update order #10360 before it is packed.", "ts": "2026-06-21T00:15:32Z"}
+{"conv": "c0009", "id": "m000401", "direction": "in", "sent_by": "human", "kind": "text", "text": "Ok, understood.", "ts": "2026-06-21T01:46:24Z"}
+{"conv": "c0097", "id": "m000402", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for writing. We can change it as long as the parcel has not left. Reply with the full address and we will confirm. Have a good week.", "ts": "2026-06-21T02:14:38Z"}
+{"conv": "c0102", "id": "m000403", "direction": "in", "sent_by": "human", "kind": "text", "text": "Unfortunately the beeswax candle was damaged in the post.", "ts": "2026-06-21T08:49:04Z"}
+{"conv": "c0102", "id": "m000404", "direction": "in", "sent_by": "human", "kind": "media", "text": "photo of a beeswax candle with a visible crack and torn packaging", "ts": "2026-06-21T08:49:14Z"}
+{"conv": "c0102", "id": "m000405", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-06-21T08:49:42Z"}
+{"conv": "c0102", "id": "m000406", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-06-21T08:50:09Z"}
+{"conv": "c0102", "id": "m000407", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hello, That should not happen, sorry. A replacement beeswax candle goes out in the next working day.", "ts": "2026-06-21T09:23:57Z"}
+{"conv": "c0103", "id": "m000408", "direction": "in", "sent_by": "human", "kind": "text", "text": "Can I cancel order #10957? I ordered the wrong thing.", "ts": "2026-06-22T07:45:38Z"}
+{"conv": "c0103", "id": "m000409", "direction": "out", "sent_by": "template", "kind": "text", "text": "Our team is online Monday to Friday, 9 to 17. We will answer as soon as we are back.", "ts": "2026-06-22T07:46:40Z"}
+{"conv": "c0103", "id": "m000410", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-06-22T07:46:42Z"}
+{"conv": "c0084", "id": "m000411", "direction": "in", "sent_by": "human", "kind": "text", "text": "I tried WELCOME5 but it says invalid.", "ts": "2026-06-22T09:01:09Z"}
+{"conv": "c0084", "id": "m000412", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-06-22T09:01:36Z"}
+{"conv": "c0103", "id": "m000413", "direction": "out", "sent_by": "human", "kind": "text", "text": "Done, #10957 is cancelled. You will get a confirmation email shortly.", "ts": "2026-06-22T09:36:29Z"}
+{"conv": "c0103", "id": "m000414", "direction": "out", "sent_by": "human", "kind": "text", "text": "If you want to reorder later, just let us know.", "ts": "2026-06-22T09:37:27Z"}
+{"conv": "c0103", "id": "m000415", "direction": "out", "sent_by": "human", "kind": "text", "text": "If you want to reorder later, just let us know.", "ts": "2026-06-22T09:37:28Z"}
+{"conv": "c0046", "id": "m000416", "direction": "in", "sent_by": "human", "kind": "text", "text": "My code SPRING10 does not work at checkout.", "ts": "2026-06-22T09:53:26Z"}
+{"conv": "c0084", "id": "m000417", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi there. Sorry about that. Codes work once per customer, so WELCOME5 may have been used before. Tell us your email and we will check. Tell us if that does not work for you.", "ts": "2026-06-22T11:15:33Z"}
+{"conv": "c0046", "id": "m000418", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for writing. Thanks for letting us know. That code only applies to orders over 40 euros and cannot be combined with sale items. We are happy to help.", "ts": "2026-06-22T13:21:46Z"}
+{"conv": "c0013", "id": "m000419", "direction": "in", "sent_by": "human", "kind": "text", "text": "I have not had any update on #10644. Can you check?", "ts": "2026-06-25T08:22:00Z"}
+{"conv": "c0013", "id": "m000420", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-06-25T08:22:43Z"}
+{"conv": "c0013", "id": "m000421", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for waiting. Order #10644 left our studio yesterday and the carrier expects it within 5 working days.", "ts": "2026-06-25T12:55:19Z"}
+{"conv": "c0119", "id": "m000422", "direction": "in", "sent_by": "human", "kind": "text", "text": "Has order #10722 shipped yet? Nothing has arrived.", "ts": "2026-06-27T10:32:28Z"}
+{"conv": "c0119", "id": "m000423", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-06-27T10:32:48Z"}
+{"conv": "c0119", "id": "m000424", "direction": "out", "sent_by": "human", "kind": "text", "text": "Hi there. Sorry for the wait on #10722. The carrier shows it in transit, so it should reach you in about 5 days.", "ts": "2026-06-27T10:36:14Z"}
+{"conv": "c0119", "id": "m000425", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-06-27T12:15:52Z"}
+{"conv": "c0024", "id": "m000426", "direction": "in", "sent_by": "human", "kind": "text", "text": "Is it too late to change the shipping address on #10308?", "ts": "2026-06-29T04:52:04Z"}
+{"conv": "c0024", "id": "m000427", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-06-29T04:52:25Z"}
+{"conv": "c0024", "id": "m000428", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for writing. Not too late. Send us the new address and we will update order #10308 before it is packed.", "ts": "2026-06-29T06:12:25Z"}
+{"conv": "c0088", "id": "m000429", "direction": "in", "sent_by": "human", "kind": "text", "text": "I need to cancel my order from yesterday.", "ts": "2026-06-30T04:51:31Z"}
+{"conv": "c0088", "id": "m000430", "direction": "in", "sent_by": "human", "kind": "text", "text": "Thanks in advance.", "ts": "2026-06-30T04:52:04Z"}
+{"conv": "c0088", "id": "m000431", "direction": "out", "sent_by": "app", "kind": "text", "text": "Thanks for getting in touch. We have your message.", "ts": "2026-06-30T04:52:32Z"}
+{"conv": "c0088", "id": "m000432", "direction": "out", "sent_by": "human", "kind": "text", "text": "Thanks for writing. Yes, order #10548 has not shipped, so we have cancelled it. The refund takes 3 to 5 working days. Have a good week.", "ts": "2026-06-30T06:39:45Z"}
+{"conv": "c0088", "id": "m000433", "direction": "in", "sent_by": "human", "kind": "text", "text": "Great, thanks.", "ts": "2026-06-30T07:01:15Z"}
