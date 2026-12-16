@@ -32,33 +32,41 @@ This was built to do that, and to make it possible to find out whether it helps.
 ## How it works
 
 ```mermaid
-flowchart TB
-    subgraph Index["Index path"]
-        LOG["message log (JSONL)"] --> PAIR["pairing: situation + human reply"]
-        PAIR --> TEXT["situation_text()"]
-        TEXT --> EMB["embedder (local)"]
-        EMB --> STORE[("SQLite store: pairs, FTS5, vectors")]
-        PAIR --> STORE
+---
+config:
+  flowchart:
+    wrappingWidth: 220
+---
+flowchart LR
+    subgraph Index["1 · Index"]
+        direction TB
+        LOG["Message log (JSONL)"] ==> PAIR["Pair each situation with the human reply"]
+        PAIR ==> EMB["situation_text() + local embedder"]
+        EMB ==> STORE[("SQLite store: pairs, FTS5, vectors")]
     end
-    subgraph Query["Query path"]
-        CHAT["chat being answered"] --> SIT["situation now"]
-        SIT --> QTEXT["situation_text()"]
-        QTEXT --> QEMB["embedder"]
-        QEMB --> SEARCH["search(): keyword, vector or hybrid RRF"]
-        SIT --> SEARCH
-        STORE --> SEARCH
-        SEARCH --> BLOCK["prompt block: quoted examples + guard text"]
-        BLOCK --> DRAFT["drafter"]
+    subgraph Query["2 · Answer a chat"]
+        direction TB
+        CHAT["Chat being answered"] ==> SEARCH{{"search(): keyword, vector or hybrid"}}
+        SEARCH ==> BLOCK["Prompt block of quoted past replies"]
+        BLOCK ==> DRAFT(["Draft"])
     end
-    subgraph Eval["Eval path"]
-        HELD["held-out moments, one per conversation"] --> REWIND["rewind to just before the reply"]
-        REWIND --> RETRIEVE["retrieve() for each arm"]
-        RETRIEVE --> EDRAFT["drafter, one prompt per arm"]
-        EDRAFT --> JUDGES["two judges, shuffled letters"]
-        JUDGES --> STATS["bootstrap, sign test, kappa, McNemar"]
-        STATS --> REPORT["Markdown report"]
+    subgraph Eval["3 · Evaluate"]
+        direction TB
+        HELD["Held-out moments, rewound to just before the reply"] ==> ARMS["Retrieve and draft once per method"]
+        ARMS ==> JUDGES["Two blind judges"]
+        JUDGES ==> STATS["Bootstrap, sign test, kappa, McNemar"]
+        STATS ==> REPORT(["Report"])
     end
-    RETRIEVE -.->|"the same function as the query path"| SEARCH
+    Index -->|store| Query
+    Query -->|"same store and search()"| Eval
+
+    style Index fill:transparent,stroke:#8b949e,stroke-dasharray:4 3
+    style Query fill:transparent,stroke:#8b949e,stroke-dasharray:4 3
+    style Eval fill:transparent,stroke:#8b949e,stroke-dasharray:4 3
+    classDef key stroke:#0969da,stroke-width:3px
+    classDef out fill:#1a7f37,stroke:#1a7f37,color:#ffffff
+    class SEARCH key
+    class DRAFT,REPORT out
 ```
 
 1. Pair. For each conversation, in time order, the customer's run of messages since the shop last spoke becomes the situation, with up to two earlier lines as context. The shop's burst of messages that follows, each within a gap of the previous one, becomes the reply. The pair id is the id of the first reply message, so indexing twice stores nothing twice. A whole burst is dropped if any part was not typed by a person: a message sent by the app, a media message, or a text that was sent the same way many times (a template). Reactions are skipped, a message stored twice is read once, and a reply that came after a maximum delay is not paired. Lines sent only by the app or a template do not count as the shop having spoken, so the person's later reply still has its situation.
